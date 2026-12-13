@@ -1,5 +1,5 @@
 export type Categorie =
-    'Transport' | 'Nouriture' | 'Communication' | 'Etude' | 'Loisirs' | 'Autre';
+    'Transport' | 'Nourriture' | 'Communication' | 'Etudes' | 'Loisirs' | 'Autres';
 
 export type Niveau = 'ok' | 'attention' | 'depasse';
 
@@ -13,7 +13,7 @@ export interface Depense {
 }
 
 export interface Budget {
-    revenuMensuel: number;
+    revenuMenssuel: number;
     limites: Record<Categorie, number>;
 }
 
