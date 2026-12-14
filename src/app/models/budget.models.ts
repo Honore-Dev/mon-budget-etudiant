@@ -1,5 +1,5 @@
 export type Categorie =
-    'Transport' | 'Nourriture' | 'Communication' | 'Etudes' | 'Loisirs' | 'Autres';
+    'Transport' | 'Nourriture' | 'Communication' | 'Études' | 'Loisirs' | 'Autres';
 
 export type Niveau = 'ok' | 'attention' | 'depasse';
 
